@@ -1,0 +1,6 @@
+{
+  "name": "MintGate — Read-Only MCP Server",
+  "description": "Localhost read-only MCP server and real-time inspector GUI for Linux Mint with secret-file permission gating, AGENT.md auto-injection, and full plan-mode code analysis tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
